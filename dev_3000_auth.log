@@ -1,0 +1,25 @@
+
+> hukuk-panel@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 562ms (126 modules)
+ ○ Compiling /register ...
+ ✓ Compiled /register in 3.6s (698 modules)
+ GET /register 200 in 4064ms
+ ✓ Compiled in 487ms (343 modules)
+ ✓ Compiled in 67ms (329 modules)
+ GET /register 200 in 65ms
+ GET /register 200 in 54ms
+ ✓ Compiled in 652ms (698 modules)
+   Reload env: .env.local
+ ✓ Compiled in 462ms (810 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 759ms (687 modules)
+ GET /_next/static/css/app/layout.css 404 in 924ms

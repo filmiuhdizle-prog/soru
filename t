@@ -1,0 +1,37 @@
+[33mdd4e31a[m[33m ([m[1;32mfix/global-core-verification-async-official[m[33m)[m Decouple verification shadow and fix official validation
+ .../authority-verification-async-official-audit.md | 173 [32m+++++++[m
+ ...ity-verification-async-official-current-flow.md |  93 [32m++++[m
+ .../retrieval-execution-exact-identity-guard.ts    |   2 [32m+[m[31m-[m
+ .../adapters/official-authority-adapter.ts         | 231 [32m++++++++[m[31m-[m
+ .../retrieval/execution/retrieval-error.ts         |   2 [32m+[m
+ .../retrieval/mapping/official-source-mapper.ts    |  16 [32m+[m[31m-[m
+ .../ports/official-authority-search-port.ts        |  23 [32m+[m
+ .../execute-verification-shadow.ts                 |  82 [32m+[m[31m--[m
+ .../sanitize-verification-summary.ts               |  20 [32m+[m[31m-[m
+ .../runtime/authority-verification-shadow/types.ts |  34 [32m+[m[31m-[m
+ .../execute-runtime-precedent-search.ts            |  21 [32m+[m[31m-[m
+ .../verification/authority-verification.ts         |   3 [32m+[m
+ .../verification/official-source-verification.ts   |  69 [32m++[m[31m-[m
+ lib/legal-core/verification/verification-result.ts |   4 [32m+[m[31m-[m
+ lib/mcp/types.ts                                   |   3 [32m+[m
+ lib/mcp/yargi.ts                                   | 558 [32m++++++++++++++++[m[31m-----[m
+ .../legal-core-tests/integration-official.test.ts  |   4 [32m+[m[31m-[m
+ .../abort-propagation.test.ts                      | 125 [32m+++++[m
+ .../browser-acceptance.ts                          |  48 [32m+[m[31m-[m
+ .../helpers.ts                                     |  12 [32m+[m[31m-[m
+ .../integration-real.test.ts                       | 120 [32m++++[m[31m-[m
+ .../official-exact-mapping.test.ts                 | 217 [32m++++++++[m
+ .../official-response-contract.test.ts             |  96 [32m++++[m
+ .../run-unit.ts                                    |  18 [32m+[m[31m-[m
+ .../security-scan.test.ts                          |  18 [32m+[m[31m-[m
+ .../unit.test.ts                                   |  41 [32m+[m[31m-[m
+ scripts/legal-core-verification-tests/helpers.ts   |   3 [32m+[m[31m-[m
+ .../integration-real-sources.test.ts               |   4 [32m+[m[31m-[m
+ .../official-pipeline.test.ts                      |   2 [32m+[m[31m-[m
+ scripts/test-citation-hard-guard.ts                |  10 [32m+[m
+ 30 files changed, 1821 insertions(+), 231 deletions(-)
+ create mode 100644 docs/authority-verification-async-official-audit.md
+ create mode 100644 docs/authority-verification-async-official-current-flow.md
+ create mode 100644 scripts/legal-core-verification-shadow-tests/abort-propagation.test.ts
+ create mode 100644 scripts/legal-core-verification-shadow-tests/official-exact-mapping.test.ts
+ create mode 100644 scripts/legal-core-verification-shadow-tests/official-response-contract.test.ts

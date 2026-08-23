@@ -1,0 +1,269 @@
+
+> hukuk-panel@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.7s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 953ms (126 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 4.4s (690 modules)
+ GET /login 200 in 4849ms
+ ✓ Compiled in 528ms (339 modules)
+ ○ Compiling /karar-veritabani ...
+ ✓ Compiled /karar-veritabani in 1590ms (928 modules)
+ GET /karar-veritabani 200 in 1858ms
+ ✓ Compiled /kararlar in 409ms (957 modules)
+ GET /kararlar 200 in 640ms
+ ○ Compiling /davalar ...
+ ✓ Compiled /davalar in 757ms (960 modules)
+ ✓ Compiled in 436ms (440 modules)
+ GET /davalar 200 in 2169ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 596ms (986 modules)
+ ○ Compiling /belge-uret ...
+ ✓ Compiled /belge-uret in 1285ms (1045 modules)
+ ✓ Compiled /davalar/yeni in 341ms (1033 modules)
+ ○ Compiling /muvekkiller ...
+ ✓ Compiled /muvekkiller in 775ms (1069 modules)
+ ✓ Compiled /karar-veritabani in 400ms (598 modules)
+ ○ Compiling /mevzuat ...
+ ✓ Compiled /mevzuat in 1274ms (1097 modules)
+ ○ Compiling /emsal-bul ...
+ ✓ Compiled /emsal-bul in 632ms (1113 modules)
+ ✓ Compiled /api/workspace/context in 379ms (647 modules)
+ GET /api/workspace/context 200 in 643ms
+ GET /api/workspace/context 200 in 172ms
+ ✓ Compiled /api/emsal in 431ms (659 modules)
+ POST /api/emsal 200 in 1154ms
+ ✓ Compiled /api/saved-decisions in 284ms (661 modules)
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: false
+}
+ POST /api/saved-decisions 500 in 553ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 274ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 233ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 275ms
+ GET /api/workspace/context 200 in 211ms
+ GET /api/workspace/context 200 in 171ms
+ POST /api/emsal 200 in 317ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: false
+}
+ POST /api/saved-decisions 500 in 251ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 226ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 243ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 227ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 222ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 230ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 225ms
+ POST /api/emsal 200 in 661ms
+ ○ Compiling /api/generate-document ...
+ ✓ Compiled /api/generate-document in 610ms (637 modules)
+AI_CALL {
+  task: 'generate-document-draft',
+  model: 'gpt-5.4-mini',
+  mode: 'draft',
+  estimatedInputTokens: 1978,
+  estimatedOutputTokens: 2400
+}
+ POST /api/generate-document 500 in 2581ms
+ POST /api/emsal 200 in 431ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1842ms (1132 modules)
+ GET / 200 in 2110ms
+ ✓ Compiled /favicon.ico in 490ms (656 modules)
+ GET /favicon.ico 200 in 568ms
+ ✓ Compiled /login in 272ms (664 modules)
+ ✓ Compiled /davalar in 232ms (674 modules)
+ GET /favicon.ico 200 in 16ms
+ ○ Compiling /dosya-analiz ...
+ ✓ Compiled /dosya-analiz in 820ms (1190 modules)
+ GET /favicon.ico 200 in 13ms
+ ✓ Compiled /karar-veritabani in 277ms (680 modules)
+ ✓ Compiled /api/workspace/context in 243ms (703 modules)
+ GET /api/workspace/context 200 in 492ms
+ GET /api/workspace/context 200 in 174ms
+ ✓ Compiled /api/emsal in 403ms (715 modules)
+ POST /api/emsal 200 in 1048ms
+ ✓ Compiled /api/saved-decisions in 260ms (717 modules)
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: false
+}
+ POST /api/saved-decisions 500 in 535ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 238ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 234ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@gmail.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: true
+}
+ POST /api/saved-decisions 500 in 227ms
+ GET /kararlar 200 in 427ms
+ GET /favicon.ico 200 in 19ms
+ GET /favicon.ico 200 in 11ms
+ POST /api/emsal 200 in 728ms
+ ✓ Compiled /api/generate-document in 440ms (671 modules)
+AI_CALL {
+  task: 'generate-document-draft',
+  model: 'gpt-5.4-mini',
+  mode: 'draft',
+  estimatedInputTokens: 1946,
+  estimatedOutputTokens: 2400
+}
+ POST /api/generate-document 500 in 1864ms
+ POST /api/emsal 200 in 542ms
+ GET /favicon.ico 200 in 17ms
+ ✓ Compiled /api/workspace/context in 308ms (651 modules)
+ GET /api/workspace/context 200 in 389ms
+ GET /api/workspace/context 200 in 10ms
+ ✓ Compiled /api/emsal in 199ms (625 modules)
+ POST /api/emsal 200 in 401ms
+ ✓ Compiled /api/saved-decisions in 268ms (627 modules)
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@hukuk.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: false
+}
+SAVE_DECISION_SUCCESS { idPresent: true, inserted: true, favorite: false }
+ POST /api/saved-decisions 200 in 327ms
+SAVE_DECISION_REAL_AUTH_REQUEST { hasUser: true }
+SAVE_DECISION_AUTH_USER_OK { userIdPresent: true, emailDomain: '*@hukuk.com' }
+SAVE_DECISION_PAYLOAD_NORMALIZED {
+  source: 'elastic',
+  hasDocumentId: true,
+  hasCourt: true,
+  hasCaseNo: true,
+  favorite: false
+}
+SAVE_DECISION_SUCCESS { idPresent: true, inserted: true, favorite: false }
+ POST /api/saved-decisions 200 in 12ms

@@ -1,0 +1,199 @@
+
+> hukuk-panel@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 4.7s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 1117ms (126 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 6.3s (690 modules)
+ GET /login 200 in 7030ms
+ ✓ Compiled in 783ms (339 modules)
+ GET /login 200 in 75ms
+ ○ Compiling /dosya-analiz ...
+ ✓ Compiled /dosya-analiz in 2.5s (896 modules)
+ GET /dosya-analiz 200 in 2897ms
+ ○ Compiling /ai-strateji ...
+ ✓ Compiled /ai-strateji in 550ms (914 modules)
+ GET /ai-strateji 200 in 791ms
+ ○ Compiling /karar-veritabani ...
+ ✓ Compiled /karar-veritabani in 871ms (973 modules)
+ GET /karar-veritabani 200 in 994ms
+ ○ Compiling /api/asistan ...
+ ✓ Compiled /api/asistan in 694ms (573 modules)
+ POST /api/asistan 400 in 846ms
+YARGI_SEARCH_RAW {
+  "toolName": "search_bedesten_unified",
+  "args": {
+    "phrase": "K?sa cevap ver: Dosya ba?lam? olmadan genel risk kontrol? nas?l yap?l?r?",
+    "court_types": [
+      "YARGITAYKARARI",
+      "DANISTAYKARAR"
+    ],
+    "pageNumber": 1
+  },
+  "parsed": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"decisions\":[],\"total_records\":0,\"requested_page\":1,\"page_size\":10,\"searched_courts\":[\"YARGITAYKARARI\",\"DANISTAYKARAR\"],\"error\":\"No data returned from Bedesten API\"}"
+        }
+      ],
+      "structuredContent": {
+        "decisions": [],
+        "total_records": 0,
+        "requested_page": 1,
+        "page_size": 10,
+        "searched_courts": [
+          "YARGITAYKARARI",
+          "DANISTAYKARAR"
+        ],
+        "error": "No data returned from Bedesten API"
+      },
+      "isError": false
+    }
+  }
+}
+MEVZUAT_RAW {
+  "toolName": "search_kanun",
+  "args": {
+    "aranacak_ifade": "K?sa cevap ver: Dosya ba?lam? olmadan genel risk kontrol? nas?l yap?l?r?",
+    "page_size": 25
+  },
+  "parsed": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"documents\":[],\"total_results\":0,\"current_page\":1,\"page_size\":25,\"total_pages\":0,\"query_used\":{\"mevzuat_tur\":\"Kanun\",\"aranacak_ifade\":\"K?sa cevap ver: Dosya ba?lam? olmadan genel risk kontrol? nas?l yap?l?r?\",\"aranacak_yer\":3,\"tam_cumle\":false,\"mevzuat_no\":null,\"baslangic_tarihi\":null,\"bitis_tarihi\":null,\"page_number\":1,\"page_size\":25},\"error_message\":\"No legislation found matching the specified criteria.\"}"
+        }
+      ],
+      "structuredContent": {
+        "documents": [],
+        "total_results": 0,
+        "current_page": 1,
+        "page_size": 25,
+        "total_pages": 0,
+        "query_used": {
+          "mevzuat_tur": "Kanun",
+          "aranacak_ifade": "K?sa cevap ver: Dosya ba?lam? olmadan genel risk kontrol? nas?l yap?l?r?",
+          "aranacak_yer": 3,
+          "tam_cumle": false,
+          "mevzuat_no": null,
+          "baslangic_tarihi": null,
+          "bitis_tarihi": null,
+          "page_number": 1,
+          "page_size": 25
+        },
+        "error_message": "No legislation found matching the specified criteria."
+      },
+      "isError": false
+    }
+  }
+}
+AI_TELEMETRY {
+  task: 'assistant',
+  model: 'gpt-5.4-mini',
+  mode: 'standard',
+  reasoningEffort: 'low',
+  estimatedInputTokens: 725,
+  estimatedOutputTokens: 2400,
+  contextChars: 2900,
+  durationMs: undefined,
+  cacheStatus: 'skip',
+  truncated: true,
+  estimatedCostUsd: 0.039625,
+  warnings: []
+}
+AI_USAGE {
+  input_tokens: 905,
+  input_tokens_details: { cached_tokens: 0 },
+  output_tokens: 516,
+  output_tokens_details: { reasoning_tokens: 23 },
+  total_tokens: 1421
+}
+AI_TELEMETRY {
+  task: 'assistant',
+  model: 'gpt-5.4-mini',
+  mode: 'standard',
+  reasoningEffort: 'low',
+  estimatedInputTokens: 725,
+  estimatedOutputTokens: 2400,
+  contextChars: 2900,
+  durationMs: 4041,
+  cacheStatus: 'skip',
+  truncated: true,
+  estimatedCostUsd: 0.039625,
+  warnings: []
+}
+ POST /api/asistan 200 in 23258ms
+ GET /ai-strateji 200 in 205ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1699ms (982 modules)
+ ○ Compiling /dosya-analiz ...
+ ✓ Compiled /dosya-analiz in 595ms (556 modules)
+ ○ Compiling /api/upload ...
+ ✓ Compiled /api/upload in 6.5s (954 modules)
+ POST /api/upload 200 in 7270ms
+ ✓ Compiled /api/analyze-file in 487ms (975 modules)
+FILE_ANALYSIS_AI_REQUEST { mode: 'quick', inputChars: 5581 }
+AI_TELEMETRY {
+  task: 'analyze-file',
+  model: 'gpt-5.4-mini',
+  mode: 'quick',
+  reasoningEffort: 'low',
+  estimatedInputTokens: 2497,
+  estimatedOutputTokens: 2400,
+  contextChars: 9986,
+  durationMs: undefined,
+  cacheStatus: 'miss',
+  truncated: true,
+  estimatedCostUsd: 0.048485,
+  warnings: []
+}
+AI_USAGE {
+  input_tokens: 3061,
+  input_tokens_details: { cached_tokens: 0 },
+  output_tokens: 2400,
+  output_tokens_details: { reasoning_tokens: 37 },
+  total_tokens: 5461
+}
+FILE_ANALYSIS_AI_PARSE_RECOVERED { chars: 7796 }
+FILE_ANALYSIS_AI_SUCCESS { mode: 'quick', hasRiskAnalysis: true, highlightCount: 0 }
+ POST /api/analyze-file 200 in 15837ms
+ GET /dosya-analiz 200 in 192ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 671ms (1004 modules)
+ GET /favicon.ico 200 in 814ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 973ms (1435 modules)
+ GET /dosya-analiz 404 in 1127ms
+ GET /_next/static/css/app/layout.css?v=1780134667126 404 in 38ms
+ GET /_next/static/chunks/main-app.js?v=1780134667126 404 in 57ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 38ms
+ GET /_next/static/chunks/app/layout.js 404 in 34ms
+ GET /favicon.ico 404 in 22ms
+ GET /dosya-analiz 200 in 183ms
+ GET /_next/static/css/app/layout.css?v=1780134673260 404 in 24ms
+ GET /_next/static/chunks/main-app.js?v=1780134673260 404 in 76ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 59ms
+ GET /_next/static/chunks/app/layout.js 404 in 54ms
+ GET /_next/static/chunks/app/(app)/dosya-analiz/page.js 404 in 58ms
+ GET /_next/static/chunks/app/(app)/layout.js 404 in 53ms
+ GET /dosya-analiz 200 in 81ms
+ GET /_next/static/css/app/layout.css?v=1780134674819 404 in 23ms
+ GET /_next/static/chunks/main-app.js?v=1780134674819 404 in 50ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 93ms
+ GET /_next/static/chunks/app/layout.js 404 in 84ms
+ GET /_next/static/chunks/app/(app)/dosya-analiz/page.js 404 in 82ms
+ GET /_next/static/chunks/app/(app)/layout.js 404 in 82ms

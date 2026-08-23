@@ -1,0 +1,1229 @@
+
+> hukuk-panel@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.4s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 1535ms (126 modules)
+ ○ Compiling /admin/mevzuat ...
+ ✓ Compiled / in 15.7s (810 modules)
+ GET / 200 in 8178ms
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ GET /admin/mevzuat 200 in 18301ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 528ms (513 modules)
+ GET /favicon.ico 200 in 678ms
+ GET / 200 in 313ms
+ ✓ Compiled /pricing in 403ms (835 modules)
+ GET /pricing 200 in 722ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1593ms (971 modules)
+ GET /login 200 in 1752ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 636ms (985 modules)
+ GET /register 200 in 743ms
+ ✓ Compiled /yasal/[slug] in 322ms (987 modules)
+ GET /yasal/kvkk-aydinlatma-metni 200 in 1098ms
+ GET /yasal/gizlilik-politikasi 200 in 124ms
+ GET /yasal/kullanim-sartlari 200 in 124ms
+ GET /yasal/ai-cikti-uyarisi 200 in 158ms
+ ✓ Compiled /api/mevzuat/health in 231ms (599 modules)
+ GET /api/mevzuat/health 200 in 695ms
+ ✓ Compiled /api/mevzuat/search in 283ms (603 modules)
+MEVZUAT_MCP_RESULT { toolName: 'search_kanun', hasRows: false }
+ GET /api/mevzuat/search?q=fazla%20calisma 200 in 4810ms
+ GET /api/mevzuat/health 200 in 202ms
+ GET /api/mevzuat/search?q=fazla%20calisma 200 in 528ms
+ GET /pricing 200 in 186ms
+ GET / 200 in 483ms
+ GET /pricing 200 in 117ms
+ GET /login 200 in 73ms
+ GET /register 200 in 100ms
+ GET /yasal/kvkk-aydinlatma-metni 200 in 193ms
+ GET /yasal/gizlilik-politikasi 200 in 145ms
+ GET /yasal/kullanim-sartlari 200 in 166ms
+ GET /yasal/ai-cikti-uyarisi 200 in 179ms
+ GET /pricing 200 in 128ms
+ ○ Compiling /api/admin/summary ...
+ ✓ Compiled /api/admin/summary in 710ms (575 modules)
+ADMIN_AUTH_CHECK {
+  userId: null,
+  email: null,
+  profileRole: null,
+  profilePlan: null,
+  allowed: false,
+  reason: 'auth_user_error',
+  readMethod: null,
+  profileErrorCode: null,
+  profileErrorMessage: 'Auth session missing!',
+  redirectTarget: '/login'
+}
+ GET /api/admin/summary 403 in 1002ms
+ ✓ Compiled /api/admin/mevzuat/health in 490ms (577 modules)
+ADMIN_AUTH_CHECK {
+  userId: null,
+  email: null,
+  profileRole: null,
+  profilePlan: null,
+  allowed: false,
+  reason: 'auth_user_error',
+  readMethod: null,
+  profileErrorCode: null,
+  profileErrorMessage: 'Auth session missing!',
+  redirectTarget: '/login'
+}
+ GET /api/admin/mevzuat/health 403 in 705ms
+ ○ Compiling /api/admin/backups ...
+ ✓ Compiled /api/admin/backups in 894ms (584 modules)
+ADMIN_AUTH_CHECK {
+  userId: null,
+  email: null,
+  profileRole: null,
+  profilePlan: null,
+  allowed: false,
+  reason: 'auth_user_error',
+  readMethod: null,
+  profileErrorCode: null,
+  profileErrorMessage: 'Auth session missing!',
+  redirectTarget: '/login'
+}
+ GET /api/admin/backups 403 in 997ms
+ ○ Compiling /api/billing/usage ...
+ ✓ Compiled /api/billing/usage in 903ms (608 modules)
+ GET /api/billing/usage 401 in 1054ms
+ ○ Compiling /api/notifications ...
+ ✓ Compiled /api/notifications in 556ms (611 modules)
+ GET /api/notifications 401 in 722ms
+ ✓ Compiled /api/workspace/context in 471ms (613 modules)
+WORKSPACE_CONTEXT_RESPONSE {
+  workspaceId: null,
+  role: 'viewer',
+  plan: 'trial',
+  entitlements: {
+    officeTasks: false,
+    workspaceMemory: false,
+    teamManagement: false,
+    workspaceTemplates: false,
+    rolePermissions: false
+  }
+}
+ GET /api/workspace/context 200 in 609ms
+ GET /api/mevzuat/search?q=fazla%20%C3%A7al%C4%B1%C5%9Fma 200 in 1888ms
+ GET /api/mevzuat/search?q=mesai 200 in 1147ms
+MEVZUAT_MCP_RESULT { toolName: 'search_kanun', hasRows: true }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7330', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7330', attempt: 2, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7223', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7405', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7223', attempt: 2, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7405', attempt: 2, rowCount: 1 }
+ GET /api/mevzuat/search?q=ihbar%20tazminat%C4%B1 200 in 9289ms
+MEVZUAT_MCP_RESULT { toolName: 'search_kanun', hasRows: true }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7545', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7381', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7528', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '7528', attempt: 2, rowCount: 1 }
+ GET /api/mevzuat/search?q=k%C4%B1dem%20tazminat%C4%B1 200 in 10678ms
+ ○ Compiling /api/admin/mevzuat/import ...
+ ✓ Compiled /api/admin/mevzuat/import in 4.4s (450 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ POST /api/admin/mevzuat/import 200 in 25436ms
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+MEVZUAT_MCP_RESULT { toolName: 'get_law_article', hasRows: true }
+MEVZUAT_MCP_RESULT { toolName: 'search_articles', hasRows: true }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_MCP_RESULT { toolName: 'search_kanun', hasRows: true }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '6098', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '6100', attempt: 1, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '6098', attempt: 2, rowCount: 1 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '6100', attempt: 2, rowCount: 1 }
+MEVZUAT_DETAIL_RESULT { lawNo: '6102', attempt: 1, rowCount: 0 }
+MEVZUAT_MCP_RESULT { toolName: 'search_within_kanun', hasRows: true }
+MEVZUAT_DETAIL_RESULT { lawNo: '6102', attempt: 2, rowCount: 1 }
+ POST /api/admin/mevzuat/import 200 in 84934ms
+ ✓ Compiled in 827ms (427 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ ✓ Compiled in 1247ms (831 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ ✓ Compiled / in 441ms (481 modules)
+ GET / 200 in 791ms
+ GET / 200 in 188ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 584ms (514 modules)
+ ✓ Compiled (590 modules)
+ ✓ Compiled in 806ms (994 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ GET / 200 in 180ms
+ GET /api/debug/elasticsearch 200 in 176ms
+ GET /login 200 in 268ms
+ GET /register 200 in 278ms
+ GET /register 200 in 281ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 304ms
+ GET /login?next=%2Femsal-bul 200 in 307ms
+ GET /login?next=%2Fdosya-analiz 200 in 309ms
+ GET /login?next=%2Fkararlar 200 in 311ms
+ GET /login?next=%2Fbelge-uret 200 in 314ms
+ GET /login?next=%2Fayarlar 200 in 317ms
+ GET / 200 in 177ms
+ GET /api/debug/elasticsearch 200 in 204ms
+ GET /register 200 in 165ms
+ GET /register 200 in 167ms
+ GET /login 200 in 174ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 207ms
+ GET /login?next=%2Fkararlar 200 in 214ms
+ GET /login?next=%2Fdosya-analiz 200 in 217ms
+ GET /login?next=%2Femsal-bul 200 in 218ms
+ GET /login?next=%2Fbelge-uret 200 in 221ms
+ GET /login?next=%2Fayarlar 200 in 224ms
+ ✓ Compiled in 1140ms (994 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ GET / 200 in 175ms
+ GET /api/debug/elasticsearch 200 in 151ms
+ GET /login 200 in 146ms
+ GET /register 200 in 187ms
+ GET /register 200 in 201ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 218ms
+ GET /login?next=%2Fayarlar 200 in 219ms
+ GET /login?next=%2Fbelge-uret 200 in 220ms
+ GET /login?next=%2Femsal-bul 200 in 223ms
+ GET /login?next=%2Fkararlar 200 in 226ms
+ GET /login?next=%2Fdosya-analiz 200 in 227ms
+ GET / 200 in 171ms
+ GET /login 200 in 148ms
+ GET /api/debug/elasticsearch 200 in 191ms
+ GET /register 200 in 168ms
+ GET /register 200 in 169ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 202ms
+ GET /login?next=%2Fdosya-analiz 200 in 203ms
+ GET /login?next=%2Femsal-bul 200 in 207ms
+ GET /login?next=%2Fbelge-uret 200 in 210ms
+ GET /login?next=%2Fayarlar 200 in 213ms
+ GET /login?next=%2Fkararlar 200 in 217ms
+ GET / 200 in 225ms
+ GET /login 200 in 95ms
+ GET /api/debug/elasticsearch 200 in 162ms
+ GET /register 200 in 141ms
+ GET /register 200 in 143ms
+ GET /login?next=%2Fdosya-analiz 200 in 139ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 139ms
+ GET /login?next=%2Fkararlar 200 in 141ms
+ GET /login?next=%2Femsal-bul 200 in 142ms
+ GET /login?next=%2Fayarlar 200 in 143ms
+ GET /login?next=%2Fbelge-uret 200 in 145ms
+ GET / 200 in 223ms
+ GET /api/debug/elasticsearch 200 in 287ms
+ GET /login 200 in 283ms
+ GET /register 200 in 278ms
+ GET /register 200 in 281ms
+ GET /login?next=%2Fayarlar 200 in 254ms
+ GET /login?next=%2Femsal-bul 200 in 189ms
+ GET /login?next=%2Fdosya-analiz 200 in 190ms
+ GET /login?next=%2Fbelge-uret 200 in 192ms
+ GET /login?next=%2Fkararlar 200 in 192ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 193ms
+ GET / 200 in 222ms
+ GET /login 200 in 137ms
+ GET /api/debug/elasticsearch 200 in 191ms
+ GET /register 200 in 173ms
+ GET /register 200 in 176ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 206ms
+ GET /login?next=%2Fdosya-analiz 200 in 210ms
+ GET /login?next=%2Fbelge-uret 200 in 212ms
+ GET /login?next=%2Femsal-bul 200 in 215ms
+ GET /login?next=%2Fkararlar 200 in 218ms
+ GET /login?next=%2Fayarlar 200 in 220ms
+ ○ Compiling /api/admin/mevzuat/import ...
+ ✓ Compiled /api/admin/mevzuat/import in 1197ms (611 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ ✓ Compiled in 1825ms (1015 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ GET / 200 in 173ms
+ GET / 200 in 126ms
+ GET /login 200 in 290ms
+ GET /register 200 in 295ms
+ GET /register 200 in 297ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 373ms
+ GET /login?next=%2Fdosya-analiz 200 in 372ms
+ GET /login?next=%2Fbelge-uret 200 in 373ms
+ GET /login?next=%2Femsal-bul 200 in 374ms
+ GET /login?next=%2Fkararlar 200 in 375ms
+ GET /login?next=%2Fayarlar 200 in 378ms
+ GET /login 200 in 325ms
+ GET /register 200 in 360ms
+ GET /register 200 in 362ms
+ GET /login?next=%2Fdosya-analiz 200 in 162ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 164ms
+ GET /login?next=%2Fkararlar 200 in 168ms
+ GET /login?next=%2Femsal-bul 200 in 168ms
+ GET /login?next=%2Fayarlar 200 in 170ms
+ GET /login?next=%2Fbelge-uret 200 in 170ms
+ GET /api/debug/elasticsearch 200 in 806ms
+ GET /api/debug/elasticsearch 200 in 794ms
+ GET / 200 in 126ms
+ GET /login 200 in 95ms
+ GET /register 200 in 111ms
+ GET /register 200 in 112ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 119ms
+ GET /login?next=%2Fdosya-analiz 200 in 121ms
+ GET /login?next=%2Fkararlar 200 in 122ms
+ GET /login?next=%2Femsal-bul 200 in 122ms
+ GET /login?next=%2Fayarlar 200 in 124ms
+ GET /login?next=%2Fbelge-uret 200 in 125ms
+ GET /api/debug/elasticsearch 200 in 797ms
+ ○ Compiling /emsal-bul ...
+ ✓ Compiled /emsal-bul in 1902ms (1147 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET /emsal-bul 200 in 2578ms
+ ✓ Compiled /api/workspace/context in 431ms (690 modules)
+ ✓ Compiled (692 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+WORKSPACE_CONTEXT_RESPONSE {
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  role: 'owner',
+  plan: 'bureau',
+  entitlements: {
+    officeTasks: true,
+    workspaceMemory: true,
+    teamManagement: true,
+    workspaceTemplates: true,
+    rolePermissions: true
+  }
+}
+ GET /api/workspace/context 200 in 1118ms
+ GET /api/notifications/unread-count 200 in 1237ms
+ GET /api/notifications/unread-count 200 in 1242ms
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+WORKSPACE_CONTEXT_RESPONSE {
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  role: 'owner',
+  plan: 'bureau',
+  entitlements: {
+    officeTasks: true,
+    workspaceMemory: true,
+    teamManagement: true,
+    workspaceTemplates: true,
+    rolePermissions: true
+  }
+}
+ GET /api/workspace/context 200 in 423ms
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+ GET /api/notifications/unread-count 200 in 399ms
+ GET /api/notifications/unread-count 200 in 452ms
+ ○ Compiling /ayarlar ...
+ ✓ Compiled /ayarlar in 783ms (1178 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET / 200 in 145ms
+ GET /login 200 in 120ms
+ GET /register 200 in 156ms
+ GET /register 200 in 165ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 173ms
+ GET /login?next=%2Fbelge-uret 200 in 174ms
+ GET /login?next=%2Fayarlar 200 in 174ms
+ GET /login?next=%2Fdosya-analiz 200 in 175ms
+ GET /login?next=%2Femsal-bul 200 in 164ms
+ GET /login?next=%2Fkararlar 200 in 165ms
+ GET /api/debug/elasticsearch 200 in 807ms
+ ○ Compiling /mevzuat ...
+ ✓ Compiled /mevzuat in 1081ms (1200 modules)
+ ✓ Compiled /api/mevzuat/search in 412ms (724 modules)
+ ✓ Compiled in 943ms (1217 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET /api/mevzuat/search?q=istihkak&limit=30&category=icra&subtopic=istihkak 200 in 2945ms
+ GET / 200 in 190ms
+ GET /login 200 in 132ms
+ GET /register 200 in 167ms
+ GET /register 200 in 173ms
+ GET /login?next=%2Fdosya-analiz 200 in 172ms
+ GET /login?next=%2Fbelge-uret 200 in 174ms
+ GET /login?next=%2Fkararlar 200 in 174ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 175ms
+ GET /login?next=%2Fayarlar 200 in 177ms
+ GET /login?next=%2Femsal-bul 200 in 200ms
+ GET /api/debug/elasticsearch 200 in 805ms
+ ✓ Compiled /api/mevzuat/article in 278ms (726 modules)
+ GET /api/mevzuat/article?lawNo=2004&lawId=176ff040-7f84-4717-b77c-88f61ae9d7c4&articleNo=99 200 in 507ms
+ GET /api/mevzuat/article?lawNo=2004&lawId=176ff040-7f84-4717-b77c-88f61ae9d7c4&articleNo=85 200 in 297ms
+ GET / 200 in 157ms
+ GET /login 200 in 116ms
+ GET /register 200 in 145ms
+ GET /register 200 in 149ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 162ms
+ GET /login?next=%2Fbelge-uret 200 in 163ms
+ GET /login?next=%2Fayarlar 200 in 164ms
+ GET /login?next=%2Femsal-bul 200 in 166ms
+ GET /login?next=%2Fdosya-analiz 200 in 168ms
+ GET /login?next=%2Fkararlar 200 in 169ms
+ GET /api/debug/elasticsearch 200 in 802ms
+ GET / 200 in 136ms
+ GET /api/debug/elasticsearch 200 in 191ms
+ GET /register 200 in 207ms
+ GET /register 200 in 211ms
+ GET /login 200 in 218ms
+ GET /login?next=%2Fkararlar 200 in 244ms
+ GET /login?next=%2Fdosya-analiz 200 in 247ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 250ms
+ GET /login?next=%2Femsal-bul 200 in 251ms
+ GET /login?next=%2Fbelge-uret 200 in 254ms
+ GET /login?next=%2Fayarlar 200 in 255ms
+ GET / 200 in 126ms
+ GET /api/debug/elasticsearch 200 in 249ms
+ GET /login 200 in 218ms
+ GET /login?next=%2Fayarlar 200 in 176ms
+ GET /register 200 in 268ms
+ GET /register 200 in 270ms
+ GET /login?next=%2Fdosya-analiz 200 in 206ms
+ GET /login?next=%2Fbelge-uret 200 in 209ms
+ GET /login?next=%2Fkararlar 200 in 211ms
+ GET /login?next=%2Femsal-bul 200 in 212ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 214ms
+ GET /api/mevzuat/search?q=fazla%20%C3%A7al%C4%B1%C5%9Fma&limit=19 200 in 2883ms
+ GET / 200 in 117ms
+ GET /api/debug/elasticsearch 200 in 121ms
+ GET /login 200 in 106ms
+ GET /register 200 in 108ms
+ GET /register 200 in 112ms
+ GET /login?next=%2Fbelge-uret 200 in 153ms
+ GET /login?next=%2Femsal-bul 200 in 156ms
+ GET /login?next=%2Fkararlar 200 in 159ms
+ GET /login?next=%2Fdosya-analiz 200 in 161ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 165ms
+ GET /login?next=%2Fayarlar 200 in 167ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1888ms (1224 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ ✓ Compiled /api/office-tasks in 496ms (723 modules)
+ ✓ Compiled (728 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+ GET /api/office-tasks?scope=summary 200 in 1434ms
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+ GET /api/office-tasks?scope=summary 200 in 1448ms
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET /api/billing/usage 200 in 2581ms
+ GET /api/billing/usage 200 in 2583ms
+ GET / 200 in 160ms
+ GET /api/debug/elasticsearch 200 in 167ms
+ GET /login 200 in 153ms
+ GET /register 200 in 179ms
+ GET /register 200 in 178ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 179ms
+ GET /login?next=%2Fayarlar 200 in 183ms
+ GET /login?next=%2Fbelge-uret 200 in 186ms
+ GET /login?next=%2Fdosya-analiz 200 in 189ms
+ GET /login?next=%2Fkararlar 200 in 221ms
+ GET /login?next=%2Femsal-bul 200 in 220ms
+ GET / 200 in 125ms
+ GET /login 200 in 96ms
+ GET /api/debug/elasticsearch 200 in 125ms
+ GET /register 200 in 119ms
+ GET /register 200 in 120ms
+ GET /login?next=%2Fbelge-uret 200 in 116ms
+ GET /login?next=%2Fdosya-analiz 200 in 117ms
+ GET /login?next=%2Fkararlar 200 in 121ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 124ms
+ GET /login?next=%2Femsal-bul 200 in 124ms
+ GET /login?next=%2Fayarlar 200 in 125ms
+ GET / 200 in 117ms
+ GET /api/debug/elasticsearch 200 in 134ms
+ GET /login 200 in 91ms
+ GET /register 200 in 112ms
+ GET /register 200 in 112ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 130ms
+ GET /login?next=%2Femsal-bul 200 in 131ms
+ GET /login?next=%2Fkararlar 200 in 132ms
+ GET /login?next=%2Fdosya-analiz 200 in 133ms
+ GET /login?next=%2Fbelge-uret 200 in 135ms
+ GET /login?next=%2Fayarlar 200 in 137ms
+ ✓ Compiled in 564ms (724 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET / 200 in 148ms
+ GET /api/debug/elasticsearch 200 in 123ms
+ GET /login 200 in 110ms
+ GET /register 200 in 124ms
+ GET /register 200 in 126ms
+ GET /login?next=%2Fdosya-analiz 200 in 147ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 148ms
+ GET /login?next=%2Fbelge-uret 200 in 148ms
+ GET /login?next=%2Fkararlar 200 in 150ms
+ GET /login?next=%2Fayarlar 200 in 151ms
+ GET /login?next=%2Femsal-bul 200 in 153ms
+ ✓ Compiled in 1172ms (1225 modules)
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET / 200 in 135ms
+ GET /login 200 in 115ms
+ GET /api/debug/elasticsearch 200 in 144ms
+ GET /register 200 in 144ms
+ GET /register 200 in 146ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 155ms
+ GET /login?next=%2Femsal-bul 200 in 157ms
+ GET /login?next=%2Fayarlar 200 in 158ms
+ GET /login?next=%2Fbelge-uret 200 in 160ms
+ GET /login?next=%2Fkararlar 200 in 143ms
+ GET /login?next=%2Fdosya-analiz 200 in 145ms
+ GET /api/mevzuat/search?q=fazla%20%C3%A7al%C4%B1%C5%9Fma&limit=18 200 in 679ms
+ GET / 200 in 136ms
+ GET /login 200 in 80ms
+ GET /api/debug/elasticsearch 200 in 119ms
+ GET /register 200 in 104ms
+ GET /register 200 in 103ms
+ GET /login?next=%2Fkararlar 200 in 120ms
+ GET /login?next=%2Fdosya-analiz 200 in 122ms
+ GET /login?next=%2Fayarlar 200 in 124ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 125ms
+ GET /login?next=%2Fbelge-uret 200 in 126ms
+ GET /login?next=%2Femsal-bul 200 in 127ms
+ GET /api/mevzuat/search?q=mesai&limit=18 200 in 1453ms
+ GET / 200 in 105ms
+ GET /login 200 in 101ms
+ GET /api/debug/elasticsearch 200 in 154ms
+ GET /login?next=%2Fayarlar 200 in 117ms
+ GET /register 200 in 118ms
+ GET /register 200 in 120ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 104ms
+ GET /login?next=%2Fbelge-uret 200 in 107ms
+ GET /login?next=%2Femsal-bul 200 in 109ms
+ GET /login?next=%2Fkararlar 200 in 111ms
+ GET /login?next=%2Fdosya-analiz 200 in 112ms
+ GET / 200 in 125ms
+ GET /api/debug/elasticsearch 200 in 151ms
+ GET /login 200 in 140ms
+ GET /register 200 in 162ms
+ GET /register 200 in 168ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 174ms
+ GET /login?next=%2Fdosya-analiz 200 in 175ms
+ GET /login?next=%2Fkararlar 200 in 178ms
+ GET /login?next=%2Femsal-bul 200 in 179ms
+ GET /login?next=%2Fbelge-uret 200 in 180ms
+ GET /login?next=%2Fayarlar 200 in 183ms
+ GET / 200 in 110ms
+ GET /api/debug/elasticsearch 200 in 128ms
+ GET /login 200 in 121ms
+ GET /login?next=%2Fayarlar 200 in 116ms
+ GET /register 200 in 123ms
+ GET /register 200 in 125ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 129ms
+ GET /login?next=%2Fdosya-analiz 200 in 130ms
+ GET /login?next=%2Fbelge-uret 200 in 131ms
+ GET /login?next=%2Fkararlar 200 in 132ms
+ GET /login?next=%2Femsal-bul 200 in 145ms
+ ○ Compiling /_not-found ...
+ GET / 404 in 784ms
+ ✓ Compiled /_not-found in 2.2s (1206 modules)
+ GET / 200 in 148ms
+ GET /_next/static/css/app/layout.css?v=1781817668118 404 in 22ms
+ GET /api/debug/elasticsearch 404 in 219ms
+ GET /register 200 in 236ms
+ GET /register 200 in 237ms
+ GET /login 200 in 314ms
+ GET /login?next=%2Fbelge-uret 200 in 315ms
+ GET /login?next=%2Fayarlar 200 in 317ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 247ms
+ GET /login?next=%2Fdosya-analiz 200 in 247ms
+ GET /login?next=%2Femsal-bul 200 in 249ms
+ GET /login?next=%2Fkararlar 200 in 250ms
+ GET / 200 in 161ms
+ GET /_next/static/css/app/layout.css?v=1781817680464 404 in 52ms
+ GET /api/debug/elasticsearch 404 in 127ms
+ GET /login 200 in 156ms
+ GET /register 200 in 175ms
+ GET /register 200 in 177ms
+ GET /login?next=%2Fdosya-analiz 200 in 188ms
+ GET /login?next=%2Fayarlar 200 in 191ms
+ GET /login?next=%2Femsal-bul 200 in 201ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 205ms
+ GET /login?next=%2Fbelge-uret 200 in 208ms
+ GET /login?next=%2Fkararlar 200 in 211ms
+ GET / 200 in 160ms
+ GET /_next/static/css/app/layout.css?v=1781817692606 404 in 54ms
+ GET /login 200 in 282ms
+ GET /register 200 in 300ms
+ GET /register 200 in 319ms
+ ○ Compiling /_error ...
+ GET /api/debug/elasticsearch 500 in 857ms
+ GET /login?next=%2Fbelge-uret 200 in 740ms
+ GET /login?next=%2Femsal-bul 200 in 742ms
+ GET /login?next=%2Fkararlar 200 in 741ms
+ GET /login?next=%2Fdosya-analiz 200 in 742ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 744ms
+ GET /login?next=%2Fayarlar 200 in 766ms
+ ✓ Compiled /_error in 3s (1428 modules)
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+ADMIN_AUTH_CHECK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  email: 'ib***@gmail.com',
+  profileRole: 'super_admin',
+  profilePlan: 'trial',
+  allowed: true,
+  reason: 'allowed',
+  readMethod: 'rpc_get_my_admin_profile',
+  profileErrorCode: null,
+  profileErrorMessage: null,
+  redirectTarget: null
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+WORKSPACE_RESOLVE_ATTEMPT { userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec' }
+ GET /_next/static/css/app/layout.css?v=1781817697232 500 in 3605ms
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_SERVICE_FALLBACK {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_PROFILE_FOUND {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  profileId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  hasWorkspaceId: true
+}
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+WORKSPACE_RESOLVE_BY_PROFILE { workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5', role: 'owner' }
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+BILLING_PLAN_RESOLVE {
+  userId: '8e06eb7d-346e-4bae-8c8c-7c7cb88bbdec',
+  workspaceId: 'a7487287-3cd9-4587-8224-09792afbbfa5',
+  workspacePlan: 'bureau',
+  normalizedPlan: 'bureau',
+  planLabel: 'Büro Pro',
+  source: 'workspace'
+}
+ GET /_next/static/css/app/layout.css?v=1781817699067 500 in 3761ms
+ GET /_next/static/css/app/layout.css?v=1781817699067 500 in 114ms
+ GET / 200 in 235ms
+ GET /_next/static/css/app/layout.css?v=1781817708054 500 in 20ms
+ GET /api/debug/elasticsearch 500 in 110ms
+ GET /login 200 in 155ms
+ GET /register 200 in 194ms
+ GET /register 200 in 196ms
+ GET /login?next=%2Fbelge-uret 200 in 207ms
+ GET /login?next=%2Fayarlar 200 in 210ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 212ms
+ GET /login?next=%2Fdosya-analiz 200 in 196ms
+ GET /login?next=%2Fkararlar 200 in 196ms
+ GET /login?next=%2Femsal-bul 200 in 196ms
+ GET / 200 in 144ms
+ GET /_next/static/css/app/layout.css?v=1781817721166 500 in 14ms
+ GET /api/debug/elasticsearch 500 in 75ms
+ GET /login 200 in 106ms
+ GET /register 200 in 111ms
+ GET /register 200 in 113ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 153ms
+ GET /login?next=%2Fdosya-analiz 200 in 166ms
+ GET /login?next=%2Femsal-bul 200 in 169ms
+ GET /login?next=%2Fkararlar 200 in 170ms
+ GET /login?next=%2Fayarlar 200 in 172ms
+ GET /login?next=%2Fbelge-uret 200 in 174ms
+ GET / 200 in 151ms
+ GET /_next/static/css/app/layout.css?v=1781817732776 500 in 14ms
+ GET /api/debug/elasticsearch 500 in 73ms
+ GET /login 200 in 133ms
+ GET /login?next=%2Fbelge-uret 200 in 135ms
+ GET /login?next=%2Fayarlar 200 in 137ms
+ GET /register 200 in 141ms
+ GET /register 200 in 142ms
+ GET /login?next=%2Fkararlar 200 in 138ms
+ GET /login?next=%2Femsal-bul 200 in 139ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 140ms
+ GET /login?next=%2Fdosya-analiz 200 in 155ms
+ GET / 200 in 141ms
+ GET /_next/static/css/app/layout.css?v=1781817744500 500 in 30ms
+ GET /api/debug/elasticsearch 500 in 126ms
+ GET /login 200 in 159ms
+ GET /register 200 in 162ms
+ GET /register 200 in 163ms
+ GET /login?next=%2Fdosya-analiz 200 in 159ms
+ GET /login?next=%2Fkararlar 200 in 161ms
+ GET /login?next=%2Femsal-bul 200 in 163ms
+ GET /login?next=%2Fbelgeler%2Fdemo-1779838269160-bj3eyt52g2 200 in 166ms
+ GET /login?next=%2Fbelge-uret 200 in 168ms
+ GET /login?next=%2Fayarlar 200 in 171ms

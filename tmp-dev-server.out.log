@@ -1,0 +1,219 @@
+
+> hukuk-panel@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.8s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 1047ms (126 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 5.2s (883 modules)
+ GET /dashboard 200 in 5937ms
+ ✓ Compiled in 763ms (397 modules)
+ ○ Compiling /dosya-analiz ...
+ ✓ Compiled /dosya-analiz in 2.6s (922 modules)
+ GET /dosya-analiz 200 in 2898ms
+ ✓ Compiled /ai-strateji in 369ms (940 modules)
+ GET /ai-strateji 200 in 508ms
+ GET /dosya-analiz 200 in 69ms
+ GET /ai-strateji 200 in 50ms
+ ○ Compiling /api/legal-strategy ...
+ ✓ Compiled /api/legal-strategy in 695ms (556 modules)
+LEGAL_STRATEGY_REQUEST { chars: 81, strategyType: 'Dava stratejisi' }
+AI_TELEMETRY {
+  task: 'legal-strategy',
+  model: 'gpt-5.5',
+  mode: 'premium',
+  reasoningEffort: 'medium',
+  estimatedInputTokens: 1218,
+  estimatedOutputTokens: 2800,
+  contextChars: 4871,
+  durationMs: undefined,
+  cacheStatus: 'miss',
+  truncated: true,
+  estimatedCostUsd: 0.04809,
+  warnings: []
+}
+AI_USAGE {
+  input_tokens: 1514,
+  input_tokens_details: { cached_tokens: 0 },
+  output_tokens: 2800,
+  output_tokens_details: { reasoning_tokens: 516 },
+  total_tokens: 4314
+}
+LEGAL_STRATEGY_SUCCESS { recovered: true, hasDraft: false }
+AI_TELEMETRY {
+  task: 'legal-strategy',
+  model: 'gpt-5.5',
+  mode: 'premium',
+  reasoningEffort: 'medium',
+  estimatedInputTokens: 2081,
+  estimatedOutputTokens: 2400,
+  contextChars: 8324,
+  durationMs: undefined,
+  cacheStatus: 'miss',
+  truncated: false,
+  estimatedCostUsd: 0.046405,
+  warnings: []
+}
+AI_USAGE {
+  input_tokens: 2468,
+  input_tokens_details: { cached_tokens: 0 },
+  output_tokens: 2400,
+  output_tokens_details: { reasoning_tokens: 1034 },
+  total_tokens: 4868
+}
+ POST /api/legal-strategy 200 in 108687ms
+ ✓ Compiled in 328ms (509 modules)
+ ✓ Compiled /api/legal-strategy in 175ms (556 modules)
+LEGAL_STRATEGY_REQUEST { chars: 242, strategyType: 'deep' }
+AI_TELEMETRY {
+  task: 'legal-strategy',
+  model: 'gpt-5.5',
+  mode: 'premium',
+  reasoningEffort: 'medium',
+  estimatedInputTokens: 1251,
+  estimatedOutputTokens: 2800,
+  contextChars: 5003,
+  durationMs: undefined,
+  cacheStatus: 'miss',
+  truncated: true,
+  estimatedCostUsd: 0.048255,
+  warnings: []
+}
+AI_USAGE {
+  input_tokens: 1553,
+  input_tokens_details: { cached_tokens: 0 },
+  output_tokens: 2800,
+  output_tokens_details: { reasoning_tokens: 1004 },
+  total_tokens: 4353
+}
+LEGAL_STRATEGY_SUCCESS { recovered: true, hasDraft: false }
+AI_TELEMETRY {
+  task: 'legal-strategy',
+  model: 'gpt-5.5',
+  mode: 'premium',
+  reasoningEffort: 'medium',
+  estimatedInputTokens: 2128,
+  estimatedOutputTokens: 2400,
+  contextChars: 8511,
+  durationMs: undefined,
+  cacheStatus: 'miss',
+  truncated: false,
+  estimatedCostUsd: 0.04664,
+  warnings: []
+}
+AI_USAGE {
+  input_tokens: 2544,
+  input_tokens_details: { cached_tokens: 0 },
+  output_tokens: 2400,
+  output_tokens_details: { reasoning_tokens: 1013 },
+  total_tokens: 4944
+}
+ POST /api/legal-strategy 200 in 105368ms
+ POST /api/legal-strategy 429 in 324ms
+ ○ Compiling /asistan ...
+ ✓ Compiled /asistan in 1227ms (1005 modules)
+ GET /asistan?context=file_analysis&id=file-1780129304229 200 in 1468ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.1s (1220 modules)
+ GET /_next/static/css/app/layout.css?v=1780131605267 404 in 2431ms
+ GET /_next/static/chunks/main-app.js?v=1780131605267 404 in 2383ms
+ GET /_next/static/chunks/app/(app)/layout.js 404 in 88ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 91ms
+ GET /ai-strateji 200 in 81ms
+ GET /_next/static/css/app/layout.css?v=1780131608106 404 in 21ms
+ GET /_next/static/chunks/main-app.js?v=1780131608106 404 in 43ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 36ms
+ GET /_next/static/chunks/app/(app)/layout.js 404 in 26ms
+ GET /_next/static/chunks/app/(app)/ai-strateji/page.js 404 in 25ms
+ ○ Compiling / ...
+ ✓ Compiled / in 690ms (1273 modules)
+ GET / 307 in 923ms
+ ✓ Compiled /dashboard in 253ms (643 modules)
+ GET /dashboard 200 in 402ms
+ GET /_next/static/css/app/layout.css?v=1780131611151 404 in 66ms
+ GET /_next/static/chunks/main-app.js?v=1780131611151 404 in 36ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 34ms
+ GET /_next/static/chunks/app/(app)/dashboard/error.js 404 in 34ms
+ GET /_next/static/chunks/app/(app)/dashboard/page.js 404 in 31ms
+ GET /_next/static/chunks/app/(app)/layout.js 404 in 30ms
+ GET /dashboard 404 in 16ms
+ GET /dashboard 404 in 16ms
+ GET /dashboard 404 in 16ms
+ GET /dashboard 404 in 13ms
+ GET /dashboard 404 in 13ms
+ GET /dashboard 404 in 13ms
+ GET /dashboard 404 in 23ms
+ GET /dashboard 404 in 22ms
+ GET /dashboard 404 in 12ms
+ GET /dashboard 404 in 12ms
+ GET /dashboard 404 in 12ms
+ GET /dashboard 404 in 15ms
+ GET / 404 in 14ms
+ GET /dashboard 404 in 18ms
+ GET / 404 in 22ms
+ GET / 404 in 20ms
+ GET / 404 in 10ms
+ GET / 404 in 11ms
+ GET / 404 in 13ms
+ GET / 404 in 10ms
+ GET / 404 in 10ms
+ GET / 404 in 11ms
+ GET / 404 in 10ms
+ GET / 404 in 16ms
+ GET / 404 in 21ms
+ ✓ Compiled /favicon.ico in 415ms (675 modules)
+ GET /favicon.ico 200 in 501ms
+ GET / 404 in 12ms
+ GET / 404 in 12ms
+ GET / 404 in 27ms
+ GET /favicon.ico 200 in 21ms
+ GET / 404 in 12ms
+ GET / 404 in 23ms
+ GET /favicon.ico 200 in 22ms
+ GET / 404 in 12ms
+ GET / 404 in 25ms
+ GET /favicon.ico 200 in 22ms
+ GET / 404 in 14ms
+ GET / 404 in 24ms
+ GET /favicon.ico 200 in 22ms
+ GET / 404 in 11ms
+ GET / 404 in 13ms
+ GET / 404 in 15ms
+ GET / 404 in 21ms
+ GET / 404 in 15ms
+ GET / 404 in 20ms
+ GET / 404 in 14ms
+ GET / 404 in 13ms
+ GET / 404 in 14ms
+ GET / 404 in 12ms
+ GET / 404 in 11ms
+ GET / 404 in 11ms
+ GET / 404 in 13ms
+ GET / 404 in 11ms
+ GET / 404 in 15ms
+ GET / 404 in 11ms
+ GET / 404 in 17ms
+ GET / 404 in 11ms
+ GET / 404 in 13ms
+ GET / 404 in 12ms
+ GET / 404 in 17ms
+ GET / 404 in 11ms
+ GET / 404 in 20ms
+ GET / 404 in 12ms
+ GET / 404 in 18ms
+ GET / 404 in 11ms
+ GET / 404 in 18ms
+ GET / 404 in 13ms
+ GET / 404 in 17ms
+ GET / 404 in 11ms
+ GET / 404 in 18ms
+ GET / 404 in 11ms
+ GET / 404 in 19ms
+ GET / 404 in 11ms
+ GET / 404 in 18ms

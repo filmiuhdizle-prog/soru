@@ -1,0 +1,41 @@
+
+
+> hukuk-panel@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+ ⚠ Port 3002 is in use, trying 3003 instead.
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3003
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.8s
+ ○ Compiling /api/emsal ...
+ ✓ Compiled /api/emsal in 724ms (166 modules)
+[MCP] search_bedesten_unified attempt 1 {"phrase":"kira tahliye itiraz","court_types":["YARGITAYKARARI","DANISTAYKARAR"],"pageNumber":1}
+[MCP] init → HTTP 200, session: 0352d1a738c641df9984b0fdcd8f2ef1
+[MCP] search_bedesten_unified → HTTP 200
+[MCP] search_bedesten_unified → first 200 chars: event: message
+data: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\"decisions\":[],\"total_records\":0,\"requested_page\":1,\"page_size\":10,\"searched_courts\":[\"YARGITAYKAR
+[MCP] search_bedesten_unified → 0 result(s)
+[MCP] search_emsal_detailed_decisions attempt 1 {"keyword":"kira tahliye itiraz","page_number":1}
+[MCP] init → HTTP 200, session: c5737ddd9b1345c7addd55b5b075f978
+[MCP] search_emsal_detailed_decisions → HTTP 200
+[MCP] search_emsal_detailed_decisions → first 200 chars: event: message
+data: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\"decisions\":[{\"id\":\"1206444000\",\"daire\":\"Diyarbakır Bölge Adliye Mahkemesi 10. Hukuk Dairesi\",\"esa
+[MCP] search_emsal_detailed_decisions → 10 result(s)
+[MCP] search_bedesten_unified attempt 1 {"phrase":"kira tahliye itiraz","court_types":["YARGITAYKARARI","ISTINAFHUKUK"],"pageNumber":1}
+[MCP] init → HTTP 200, session: 7fb3b69deb7e4ce48625c776cd167ca2
+[MCP] search_bedesten_unified → HTTP 200
+[MCP] search_bedesten_unified → first 200 chars: event: message
+data: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\"decisions\":[{\"documentId\":\"71370900\",\"itemType\":{\"name\":\"YARGITAYKARARI\",\"description\":\"Yargı
+[MCP] search_bedesten_unified → 10 result(s)
+[MCP] search_anayasa_unified attempt 1 {"decision_type":"bireysel_basvuru","keywords":["kira","tahliye","itiraz"]}
+[MCP] init → HTTP 200, session: 5a9d3349dfb14955a938ab3d43b8eeb4
+[MCP] search_anayasa_unified → HTTP 200
+[MCP] search_anayasa_unified → first 200 chars: event: message
+data: {"jsonrpc":"2.0","id":1,"result":{"_meta":{"fastmcp":{"wrap_result":true}},"content":[{"type":"text","text":"{\n  \"decision_type\": \"bireysel_basvuru\",\n  \"decisions\": [\n  
+[MCP] search_anayasa_unified → 10 result(s)
+ POST /api/emsal 200 in 27178ms
