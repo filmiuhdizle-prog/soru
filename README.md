@@ -52,6 +52,4 @@ WHERE email = 'TEST_EMAIL';
 If that user has no workspace, create a workspace record, add the user as `owner` in `workspace_members`, and update `profiles.workspace_id` to the created workspace identifier. Use only controlled test accounts for this operation.
 
 
-## 📥 Proje İndirme Linki
-Büyük dosya boyutundan dolayı proje Google Drive üzerinde tutulmaktadır:
-[Projeyi İndirmek İçin Tıklayın https://drive.google.com/file/d/1L4grLQzHReCrCBla35qg2jFrtV9j93j9/view?usp=sharing
+
